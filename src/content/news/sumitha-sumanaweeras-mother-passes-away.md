@@ -30,4 +30,4 @@ The funeral will take place on **Thursday 3 December 2026, from 8.30 a.m. to
 
 The cremation will follow at the **General Cemetery, Borella**.
 
-*May she rest in peace.*
+*May she attain the supreme bliss of Nibbāna.*
