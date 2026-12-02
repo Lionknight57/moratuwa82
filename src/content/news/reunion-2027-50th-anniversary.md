@@ -8,8 +8,8 @@ draft: false
 ---
 
 Fifty years since the 1977 intake. The organizing committee has settled the venue
-and the shape of the weekend: **two nights and three days at Centauria Lake
-Resort, Udawalawe**, travelling together by bus from UoM on Saturday 12 June and
+and the shape of the weekend: **two nights and three days at [Centauria Lake
+Resort](https://centauriaresorts.com/centauria-lake/), Udawalawe**, travelling together by bus from UoM on Saturday 12 June and
 returning on Monday 14 June. We cut the anniversary cake on **Sunday 13 June 2027**.
 
 As of the 27 June 2026 circular, **115 participants** are expected and

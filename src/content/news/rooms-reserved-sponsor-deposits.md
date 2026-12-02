@@ -5,8 +5,8 @@ summary: "Every room at Centauria Lake Resort is booked, and the committee has i
 draft: false
 ---
 
-**All rooms have been reserved** for the 50th anniversary reunion at Centauria
-Lake Resort. The organizing committee has now issued the bank details for
+**All rooms have been reserved** for the 50th anniversary reunion at [Centauria
+Lake Resort](https://centauriaresorts.com/centauria-lake/). The organizing committee has now issued the bank details for
 sponsors to deposit their agreed contributions.
 
 ## For sponsors only
