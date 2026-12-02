@@ -9,7 +9,8 @@ draft: false
 ## Update, 1 December: 39 confirmed
 
 **39 participants have already confirmed** they will join our annual
-get-together on 19 December.
+get-together at [Seethawaka Miracle Nature Resort](https://www.seethawakamiracle.lk/), Avissawella, on
+19 December.
 
 A few have paid online. **If you haven't, please pay at the venue.** The day's
 programme will be shared shortly.
@@ -17,8 +18,8 @@ programme will be shared shortly.
 ## The original announcement
 
 A kind reminder to our batchmates: we have finalized our batch reunion for
-**Saturday, 19 December 2026** at **Seethawaka Miracle Nature Resort,
-Avissawella**.
+**Saturday, 19 December 2026** at **[Seethawaka Miracle Nature
+Resort](https://www.seethawakamiracle.lk/), Avissawella**.
 
 **Please confirm your participation before the end of October.** Since we could
 not meet last year because of Cyclone Ditwah, we earnestly request you all to
