@@ -33,7 +33,7 @@ The funeral will take place on **Thursday 3 December 2026, from 8.30 a.m. to
 
 The cremation will follow at the **General Cemetery, Borella**.
 
-Lucky and several other batchmates visited the funeral parlour to pay their
+[Lakshman (Lucky) Joseph](/members/) and several other batchmates visited the funeral parlour to pay their
 last respects and to offer their condolences to Sumitha and the family.
 
 *May she attain the supreme bliss of Nibbāna.*
