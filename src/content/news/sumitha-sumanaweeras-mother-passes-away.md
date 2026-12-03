@@ -4,6 +4,9 @@ date: 2026-12-01
 summary: "Mrs H. W. Thilaka Sumanaweera, mother of our batchmate Sumitha Sumanaweera and a retired school teacher, has passed away. The funeral is on Thursday 3 December at Jayaratne \"The Respect\" Funeral Parlour, Borella, with cremation at the General Cemetery, Borella."
 heroImage: "site/thilaka-sumanaweera"
 heroWidth: 202
+images:
+  - publicId: "site/thilaka-sumanaweera-lying-in-state"
+    caption: "Mrs Thilaka Sumanaweera lying in state at Jayaratne \"The Respect\" Funeral Parlour, Borella, on 3 December 2026."
 draft: false
 ---
 
@@ -29,5 +32,8 @@ The funeral will take place on **Thursday 3 December 2026, from 8.30 a.m. to
 5.00 p.m.**, at **Jayaratne "The Respect" Funeral Parlour, Borella**.
 
 The cremation will follow at the **General Cemetery, Borella**.
+
+Lucky and several other batchmates visited the funeral parlour to pay their
+last respects and to offer their condolences to Sumitha and the family.
 
 *May she attain the supreme bliss of Nibbāna.*
