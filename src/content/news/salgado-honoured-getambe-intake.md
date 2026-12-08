@@ -4,6 +4,9 @@ date: 2026-12-07
 summary: "The Kandy Municipal Council has honoured our batchmate Ranjith Salgado, who worked as a volunteer to restore Kandy's water supply after Cyclone Ditwah and to rebuild the destroyed Getambe water intake within a year."
 heroImage: "site/salgado-getambe-plaque"
 heroWidth: 560
+images:
+  - publicId: "site/salgado-getambe-inauguration"
+    caption: "At the new Getambe water intake on the day of its inauguration."
 draft: false
 ---
 
