@@ -6,7 +6,7 @@ heroImage: "site/salgado-getambe-plaque"
 heroWidth: 560
 images:
   - publicId: "site/salgado-getambe-inauguration"
-    caption: "At the new Getambe water intake on the day of its inauguration."
+    caption: "Ranjith Salgado (right, pointing) shows the Hon. Prime Minister, beside him, around the new Getambe water intake on the day of its inauguration."
 draft: false
 ---
 
