@@ -14,7 +14,7 @@ could not meet last year because of Cyclone Ditwah.
 
 **[See the photos in the Reunion 2026 album →](/gallery/reunion2026/)**
 
-## A thank-you from Lucksman
+## A thank-you from Lakshman
 
 > Indeed, thanks to all batchmates and their spouses for making today's event a
 > colourful and memorable one.
@@ -24,4 +24,4 @@ could not meet last year because of Cyclone Ditwah.
 > Thanks to my organizing teammates Denzil, Ranjith, Ruwan and Mohan for all
 > your untiring efforts in organizing the event 👍🌹🌹
 >
-> — Lucksman
+> — [Lakshman](/members/)
