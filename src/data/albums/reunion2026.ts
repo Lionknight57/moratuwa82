@@ -1,0 +1,203 @@
+// The "Reunion 2026" album — the batch reunion at Seethawaka Miracle Nature
+// Resort, Avissawella, on 19 December 2026.
+//
+// Built by hand from WhatsApp photos. The filenames carry the time they were
+// *sent*, in the sender's or receiver's time zone, not when they were taken, so
+// the photos are grouped by what they show. Nobody is named in the captions:
+// names need someone who can recognise the faces.
+//
+// sourceDir is a local folder, not a permanent home — pass SOURCE_DIR=<path> to
+// `npm run upload` if the originals move. It also holds five videos, which
+// albums don't support.
+
+import type { Album } from './types.ts';
+
+const album: Album = {
+  slug: 'reunion2026',
+  title: 'Reunion 2026',
+  summary: 'The batch reunion at Seethawaka Miracle Nature Resort, Avissawella, 19 December 2026.',
+  cover: 'reunion2026/group-steps',
+  intro:
+    'The batch met at Seethawaka Miracle Nature Resort, Avissawella, on ' +
+    '19 December 2026.',
+  sourceDir: 'C:/Dell/Setawaka2026',
+  sections: [
+    {
+      title: 'Group photographs',
+      photos: [
+        {
+          publicId: 'reunion2026/group-steps',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 7.26.45 AM.jpeg',
+          caption: 'On the steps.',
+        },
+        {
+          publicId: 'reunion2026/group-full',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 7.26.44 AM.jpeg',
+          caption: 'The full group.',
+        },
+        {
+          publicId: 'reunion2026/ladies-poolside',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 7.03.43 AM.jpeg',
+          caption: 'By the pool.',
+        },
+        {
+          publicId: 'reunion2026/three-on-wall',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 6.38.20 AM.jpeg',
+          caption: '',
+        },
+      ],
+    },
+    {
+      title: 'Around the grounds',
+      photos: [
+        {
+          publicId: 'reunion2026/waterfall',
+          sourceFile: 'WhatsApp Image 2026-12-18 at 11.44.36 PM.jpeg',
+          caption: 'The waterfall.',
+        },
+        {
+          publicId: 'reunion2026/arrival-path',
+          sourceFile: 'WhatsApp Image 2026-12-18 at 11.44.40 PM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/steps-1',
+          sourceFile: 'WhatsApp Image 2026-12-18 at 11.44.38 PM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/steps-2',
+          sourceFile: 'WhatsApp Image 2026-12-18 at 11.44.37 PM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/steps-3',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 12.27.56 AM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/stairway',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 12.27.57 AM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/path-1',
+          sourceFile: 'WhatsApp Image 2026-12-18 at 11.44.42 PM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/path-2',
+          sourceFile: 'WhatsApp Image 2026-12-18 at 11.44.44 PM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/path-3',
+          sourceFile: 'WhatsApp Image 2026-12-18 at 11.44.49 PM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/by-the-stream',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 1.08.23 AM.jpeg',
+          caption: 'By the stream.',
+        },
+        {
+          publicId: 'reunion2026/pool',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 7.03.44 AM.jpeg',
+          caption: 'The swimming pool.',
+        },
+      ],
+    },
+    {
+      title: 'The get-together',
+      photos: [
+        {
+          publicId: 'reunion2026/gathering-1',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 12.19.50 AM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/gathering-2',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 12.19.52 AM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/gathering-3',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 12.19.55 AM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/gathering-4',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 12.19.57 AM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/gathering-5',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 7.03.48 AM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/gathering-6',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 12.28.27 AM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/gathering-7',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 12.28.28 AM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/gathering-8',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 12.28.29 AM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/gathering-9',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 12.28.29 AM (1).jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/gathering-10',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 12.31.43 AM.jpeg',
+          caption: '',
+        },
+      ],
+    },
+    {
+      title: 'Food and conversation',
+      photos: [
+        {
+          publicId: 'reunion2026/barbecue-1',
+          sourceFile: 'WhatsApp Image 2026-12-18 at 11.44.38 PM (1).jpeg',
+          caption: 'At the barbecue.',
+        },
+        {
+          publicId: 'reunion2026/barbecue-2',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 7.03.42 AM.jpeg',
+          caption: 'The barbecue.',
+        },
+        {
+          publicId: 'reunion2026/table-1',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 7.03.50 AM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/table-2',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 7.03.44 AM (1).jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/table-3',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 7.03.51 AM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/lounge',
+          sourceFile: 'WhatsApp Image 2026-12-19 at 7.03.52 AM.jpeg',
+          caption: '',
+        },
+      ],
+    },
+  ],
+};
+
+export default album;

@@ -16,6 +16,7 @@ import reunion2014 from './reunion2014.ts';
 import reunion2015 from './reunion2015.ts';
 import reunion2016 from './reunion2016.ts';
 import reunion2024 from './reunion2024.ts';
+import reunion2026 from './reunion2026.ts';
 import vasanthaMaryland from './vasantha-maryland.ts';
 import ourTeachers from './our-teachers.ts';
 
@@ -33,6 +34,7 @@ export const albums: Album[] = [
   reunion2024,
   vasanthaMaryland,
   ourTeachers,
+  reunion2026,
 ];
 
 export const albumBySlug = (slug: string): Album | undefined =>
