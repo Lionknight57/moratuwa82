@@ -43,7 +43,7 @@ const album: Album = {
         {
           publicId: 'reunion2026/three-on-wall',
           sourceFile: 'WhatsApp Image 2026-12-19 at 6.38.20 AM.jpeg',
-          caption: '',
+          caption: 'Civil Engineering Professors',
         },
       ],
     },
