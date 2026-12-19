@@ -28,12 +28,12 @@ const album: Album = {
         {
           publicId: 'reunion2026/group-steps',
           sourceFile: 'WhatsApp Image 2026-12-19 at 7.26.45 AM.jpeg',
-          caption: 'On the steps.',
+          caption: 'Batchmates',
         },
         {
           publicId: 'reunion2026/group-full',
           sourceFile: 'WhatsApp Image 2026-12-19 at 7.26.44 AM.jpeg',
-          caption: 'The full group.',
+          caption: 'Batchmates and Spouses',
         },
         {
           publicId: 'reunion2026/ladies-poolside',
