@@ -3,8 +3,8 @@
 //
 // Built by hand from WhatsApp photos. The filenames carry the time they were
 // *sent*, in the sender's or receiver's time zone, not when they were taken, so
-// the photos are grouped by what they show. Nobody is named in the captions:
-// names need someone who can recognise the faces.
+// the photos are grouped by what they show. Names are added only
+// when supplied by someone who can recognise the faces.
 //
 // sourceDir is a local folder, not a permanent home — pass SOURCE_DIR=<path> to
 // `npm run upload` if the originals move. It also holds five videos, which
@@ -28,7 +28,17 @@ const album: Album = {
         {
           publicId: 'reunion2026/group-steps',
           sourceFile: 'WhatsApp Image 2026-12-19 at 7.26.45 AM.jpeg',
-          caption: 'Batchmates',
+          // Names supplied by the batch, 19 Dec 2026; row counts match the photo.
+          caption:
+            'Batchmates\n' +
+            'Front row L-R: Pani Patrick Piyasena, Jayalath Warnakulasuriya, Chandra Galappaththi, ' +
+            'Deepa Liyanagama, Jayantha Gunathilake, Gamini Ranaweera, Ranjith Salgado, ' +
+            'Kolita Weerasekera, Nimal Gunarathne\n' +
+            'Middle row L-R: Nihal Hettiarachchi, Mohan Silva, Ariyadasa Abeywickrama, ' +
+            'Denzil Lokuliyana, Priyantha Mendis, Ranjith Wijegunasekera, Senaka Wijesinghe, ' +
+            'Rohitha Fernando\n' +
+            'Top row L-R: Ruwan Weerasekera, Ananda Rajakaruna, Lakshman Joseph, Saman Gamage, ' +
+            'Jinasiri Samarakoon, Harischandra Liyanagamage',
         },
         {
           publicId: 'reunion2026/group-full',
