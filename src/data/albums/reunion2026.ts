@@ -31,7 +31,7 @@ const album: Album = {
           // Names supplied by the batch, 19 Dec 2026; row counts match the photo.
           caption:
             'Batchmates\n' +
-            'Front row L-R: Pani Patrick Piyasena, Jayalath Warnakulasuriya, Chandra Galappaththi, ' +
+            'Front row L-R: Pani Patrick Piyasena, Jayalath Warnakulasuriya, Rohitha Swarna, ' +
             'Deepa Liyanagama, Jayantha Gunathilake, Gamini Ranaweera, Ranjith Salgado, ' +
             'Kolita Weerasekera, Nimal Gunarathne\n' +
             'Middle row L-R: Nihal Hettiarachchi, Mohan Silva, Ariyadasa Abeywickrama, ' +
