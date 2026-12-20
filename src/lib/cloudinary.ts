@@ -6,6 +6,7 @@
 const CLOUD_NAME = import.meta.env.PUBLIC_CLOUDINARY_CLOUD_NAME || 'demo';
 
 const BASE = `https://res.cloudinary.com/${CLOUD_NAME}/image/upload`;
+const VIDEO_BASE = `https://res.cloudinary.com/${CLOUD_NAME}/video/upload`;
 
 type ImgOpts = {
   width?: number;
@@ -35,3 +36,13 @@ export function cldSrcSet(publicId: string, widths = [400, 800, 1200, 1600]): st
     .map((w) => `${cldUrl(publicId, { width: w })} ${w}w`)
     .join(', ');
 }
+
+/**
+ * A video as uploaded. Deliberately untransformed: WhatsApp files are already
+ * small H.264 MP4s, and transcoding video burns through Cloudinary credits.
+ */
+export const cldVideoUrl = (publicId: string): string => `${VIDEO_BASE}/${publicId}.mp4`;
+
+/** A still from one second into a video, for use as its poster. */
+export const cldVideoPoster = (publicId: string, width = 800): string =>
+  `${VIDEO_BASE}/so_1,w_${width},c_scale,q_auto/${publicId}.jpg`;

@@ -7,8 +7,8 @@
 // when supplied by someone who can recognise the faces.
 //
 // sourceDir is a local folder, not a permanent home — pass SOURCE_DIR=<path> to
-// `npm run upload` if the originals move. It also holds five videos, which
-// albums don't support.
+// `npm run upload` if the originals move. It also holds exact
+// duplicates (sent twice), which are left out here.
 
 import type { Album } from './types.ts';
 
@@ -51,6 +51,16 @@ const album: Album = {
           caption: 'By the pool.',
         },
         {
+          publicId: 'reunion2026/ladies-bench',
+          sourceFile: 'WhatsApp Image 2026-12-20 at 7.04.01 AM (1).jpeg',
+          caption: 'By the pool.',
+        },
+        {
+          publicId: 'reunion2026/ladies-pool-edge',
+          sourceFile: 'WhatsApp Image 2026-12-20 at 7.04.01 AM.jpeg',
+          caption: 'By the pool.',
+        },
+        {
           publicId: 'reunion2026/three-on-wall',
           sourceFile: 'WhatsApp Image 2026-12-19 at 6.38.20 AM.jpeg',
           caption: 'Civil Engineering Professors',
@@ -60,6 +70,11 @@ const album: Album = {
     {
       title: 'Around the grounds',
       photos: [
+        {
+          publicId: 'reunion2026/resort-sign',
+          sourceFile: 'WhatsApp Image 2026-12-20 at 7.05.32 AM (1).jpeg',
+          caption: 'Seethawaka Miracle Nature Resort.',
+        },
         {
           publicId: 'reunion2026/waterfall',
           sourceFile: 'WhatsApp Image 2026-12-18 at 11.44.36 PM.jpeg',
@@ -106,9 +121,29 @@ const album: Album = {
           caption: '',
         },
         {
+          publicId: 'reunion2026/selfie',
+          sourceFile: 'WhatsApp Image 2026-12-20 at 7.04.03 AM (1).jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/two-on-steps',
+          sourceFile: 'WhatsApp Image 2026-12-20 at 7.04.05 AM.jpeg',
+          caption: '',
+        },
+        {
+          publicId: 'reunion2026/among-the-shelters',
+          sourceFile: 'WhatsApp Image 2026-12-20 at 7.04.04 AM.jpeg',
+          caption: '',
+        },
+        {
           publicId: 'reunion2026/by-the-stream',
           sourceFile: 'WhatsApp Image 2026-12-19 at 1.08.23 AM.jpeg',
           caption: 'By the stream.',
+        },
+        {
+          publicId: 'reunion2026/places-board',
+          sourceFile: 'WhatsApp Image 2026-12-20 at 7.05.32 AM.jpeg',
+          caption: 'Places to visit around Seethawaka.',
         },
         {
           publicId: 'reunion2026/pool',
@@ -120,6 +155,11 @@ const album: Album = {
     {
       title: 'The get-together',
       photos: [
+        {
+          publicId: 'reunion2026/moving-chairs',
+          sourceFile: 'WhatsApp Image 2026-12-20 at 7.04.03 AM.jpeg',
+          caption: 'Moving the chairs.',
+        },
         {
           publicId: 'reunion2026/gathering-1',
           sourceFile: 'WhatsApp Image 2026-12-19 at 12.19.50 AM.jpeg',
@@ -170,6 +210,11 @@ const album: Album = {
           sourceFile: 'WhatsApp Image 2026-12-19 at 12.31.43 AM.jpeg',
           caption: '',
         },
+        {
+          publicId: 'reunion2026/on-the-phone',
+          sourceFile: 'WhatsApp Image 2026-12-20 at 7.04.02 AM.jpeg',
+          caption: '',
+        },
       ],
     },
     {
@@ -206,6 +251,58 @@ const album: Album = {
           caption: '',
         },
       ],
+    },
+  ],
+  videos: [
+    {
+      publicId: 'reunion2026/video-resort',
+      sourceFile: 'WhatsApp Video 2026-12-19 at 7.02.58 AM.mp4',
+      caption: 'Arriving at the resort.',
+    },
+    {
+      publicId: 'reunion2026/video-grounds-1',
+      sourceFile: 'WhatsApp Video 2026-12-19 at 4.45.34 AM.mp4',
+      caption: 'Around the grounds.',
+    },
+    {
+      publicId: 'reunion2026/video-grounds-2',
+      sourceFile: 'WhatsApp Video 2026-12-19 at 4.58.15 AM - upright minus 1s.mp4',
+      caption: 'Around the grounds.',
+    },
+    {
+      publicId: 'reunion2026/video-steps-1',
+      sourceFile: 'WhatsApp Video 2026-12-19 at 4.47.05 AM.mp4',
+      caption: 'Coming down the steps.',
+    },
+    {
+      publicId: 'reunion2026/video-steps-2',
+      sourceFile: 'WhatsApp Video 2026-12-19 at 4.48.05 AM.mp4',
+      caption: 'Coming down the steps.',
+    },
+    {
+      publicId: 'reunion2026/video-steps-3',
+      sourceFile: 'WhatsApp Video 2026-12-20 at 7.04.07 AM (1).mp4',
+      caption: 'Coming down the steps.',
+    },
+    {
+      publicId: 'reunion2026/video-gathering-1',
+      sourceFile: 'WhatsApp Video 2026-12-20 at 7.04.05 AM.mp4',
+      caption: 'At the get-together.',
+    },
+    {
+      publicId: 'reunion2026/video-gathering-2',
+      sourceFile: 'WhatsApp Video 2026-12-20 at 7.04.07 AM.mp4',
+      caption: 'At the microphone.',
+    },
+    {
+      publicId: 'reunion2026/video-gathering-3',
+      sourceFile: 'WhatsApp Video 2026-12-20 at 7.04.06 AM.mp4',
+      caption: 'At the microphone.',
+    },
+    {
+      publicId: 'reunion2026/video-gathering-4',
+      sourceFile: 'WhatsApp Video 2026-12-20 at 7.05.22 AM.mp4',
+      caption: 'At the microphone.',
     },
   ],
 };

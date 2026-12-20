@@ -46,7 +46,8 @@ Current albums: `historical.ts` ("Old Photographs", 43) and `reunion2006.ts`
 
 1. Write `src/data/albums/<slug>.ts` with a default-exported `Album`: a `slug`,
    `title`, `summary`, `cover` publicId, `sourceDir`, and `sections`. Photos are
-   `{ publicId, sourceFile, caption }`. Sections may be untitled.
+   `{ publicId, sourceFile, caption }`. Sections may be untitled. An optional
+   `videos` list takes the same fields; keep clips small, they're served as is.
 2. Add it to `albums` in `index.ts`.
 3. Upload its photos (below). The page and card appear on their own.
 

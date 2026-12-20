@@ -1,4 +1,4 @@
-// One-time uploader for an album's photos.
+// One-time uploader for an album's photos and videos.
 //
 // Reads the sourceFile -> publicId mapping straight out of the album data, so
 // the album file stays the single source of truth. Safe to re-run: photos that
@@ -42,7 +42,11 @@ const sourceDir = process.env.SOURCE_DIR
   ? resolve(process.env.SOURCE_DIR)
   : resolve(process.cwd(), album.sourceDir);
 
-const photos = photosOf(album);
+const videos = album.videos ?? [];
+const files = [
+  ...photosOf(album).map((p) => ({ ...p, type: 'image' as const })),
+  ...videos.map((v) => ({ ...v, type: 'video' as const })),
+];
 
 // Verify every source file resolves before uploading anything, so a typo fails
 // fast instead of half-way through.
@@ -50,7 +54,7 @@ if (!existsSync(sourceDir)) {
   fail(`Source directory not found:\n  ${sourceDir}\nSet SOURCE_DIR to point at it.`);
 }
 
-const missing = photos.filter((p) => !existsSync(join(sourceDir, p.sourceFile)));
+const missing = files.filter((p) => !existsSync(join(sourceDir, p.sourceFile)));
 if (missing.length > 0) {
   fail(
     `${missing.length} source file(s) not found in ${sourceDir}:\n` +
@@ -58,14 +62,14 @@ if (missing.length > 0) {
   );
 }
 
-const totalBytes = photos.reduce((n, p) => n + statSync(join(sourceDir, p.sourceFile)).size, 0);
+const totalBytes = files.reduce((n, p) => n + statSync(join(sourceDir, p.sourceFile)).size, 0);
 console.log(`Album:   ${album.title} (${album.slug})`);
 console.log(`Source:  ${sourceDir}`);
-console.log(`Photos:  ${photos.length} (${(totalBytes / 1024 / 1024).toFixed(1)} MB)`);
+console.log(`Files:   ${files.length - videos.length} photos, ${videos.length} videos (${(totalBytes / 1024 / 1024).toFixed(1)} MB)`);
 
 if (dryRun) {
   console.log('\nDry run — nothing will be uploaded. Planned mapping:\n');
-  for (const p of photos) console.log(`  ${p.sourceFile.padEnd(56)} -> ${p.publicId}`);
+  for (const p of files) console.log(`  ${p.sourceFile.padEnd(56)} -> ${p.publicId}`);
   console.log('\n✓ All source files found. Re-run without --dry-run to upload.');
   process.exit(0);
 }
@@ -87,8 +91,8 @@ cloudinary.config({ cloud_name: cloudName, api_key: apiKey, api_secret: apiSecre
 let uploaded = 0;
 let failed = 0;
 
-for (const [i, photo] of photos.entries()) {
-  const n = `[${String(i + 1).padStart(3)}/${photos.length}]`;
+for (const [i, photo] of files.entries()) {
+  const n = `[${String(i + 1).padStart(3)}/${files.length}]`;
   try {
     const res = await cloudinary.uploader.upload(join(sourceDir, photo.sourceFile), {
       public_id: photo.publicId,
@@ -96,7 +100,7 @@ for (const [i, photo] of photos.entries()) {
       use_filename: false,
       unique_filename: false,
       overwrite,
-      resource_type: 'image',
+      resource_type: photo.type,
     });
     uploaded++;
     console.log(`${n} ✓ ${res.public_id}`);

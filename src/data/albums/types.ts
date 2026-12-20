@@ -14,6 +14,9 @@ export type AlbumPhoto = {
   caption: string;
 };
 
+/** Same fields as a photo, but the public ID names a Cloudinary *video*. */
+export type AlbumVideo = AlbumPhoto;
+
 export type AlbumSection = {
   /** Omitted for sections the original page left unlabelled. */
   title?: string;
@@ -33,6 +36,8 @@ export type Album = {
   /** Optional closing note under the photos. */
   closing?: string;
   sections: AlbumSection[];
+  /** Optional; shown in their own "Videos" section after the photos. */
+  videos?: AlbumVideo[];
   /**
    * Where the originals live, for the upload script. Absolute, or relative to
    * the repo root. Omit for albums whose images are already on Cloudinary.

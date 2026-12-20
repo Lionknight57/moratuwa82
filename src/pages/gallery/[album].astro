@@ -2,7 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import CldImage from '../../components/CldImage.astro';
 import SectionNav from '../../components/SectionNav.astro';
-import { cldUrl } from '../../lib/cloudinary';
+import { cldUrl, cldVideoUrl, cldVideoPoster } from '../../lib/cloudinary';
 import { anchorIds } from '../../lib/anchors';
 import { albums } from '../../data/albums';
 import type { Album } from '../../data/albums';
@@ -16,12 +16,15 @@ const { album } = Astro.props as { album: Album };
 
 // Anchor ids for titled sections, so /gallery/<album>/#<id> jumps straight
 // there. Untitled sections get no id and stay out of the jump list.
-const ids = anchorIds(album.sections.map((s) => s.title));
+const videos = album.videos ?? [];
+const ids = anchorIds([...album.sections.map((s) => s.title), videos.length ? 'Videos' : undefined]);
+const videosId = ids[album.sections.length];
 const sections = album.sections.map((section, i) => ({ section, id: ids[i] }));
 
 const toc = sections
   .filter((s) => s.id)
-  .map((s) => ({ id: s.id!, label: s.section.title! }));
+  .map((s) => ({ id: s.id!, label: s.section.title! }))
+  .concat(videosId ? [{ id: videosId, label: 'Videos' }] : []);
 
 // Per-photo anchor, so a single photo can be linked to directly. Derived from
 // the Cloudinary public ID (unique within an album) with the album prefix
@@ -74,6 +77,27 @@ const altFor = (caption: string, sectionTitle?: string) =>
     </section>
   ))}
 
+  {videos.length > 0 && (
+    <section class="album-section" id={videosId}>
+      <h2>Videos</h2>
+      <div class="grid">
+        {videos.map((video, i) => (
+          <figure id={photoId(video.publicId)}>
+            <video
+              controls
+              playsinline
+              preload="none"
+              poster={cldVideoPoster(video.publicId)}
+              src={cldVideoUrl(video.publicId)}
+              aria-label={video.caption || `Video ${i + 1}`}
+            />
+            {video.caption && <figcaption>{video.caption}</figcaption>}
+          </figure>
+        ))}
+      </div>
+    </section>
+  )}
+
   {album.closing && <p class="closing">{album.closing}</p>}
 
   <!-- Lightbox: enhanced by the script below; falls back to opening the image. -->
@@ -106,6 +130,8 @@ const altFor = (caption: string, sectionTitle?: string) =>
     /* Scoped to .grid so these thumbnail rules never reach the lightbox figure. */
     .grid figure { margin: 0; background: var(--card); border: 1px solid var(--border); border-radius: 10px; overflow: hidden; scroll-margin-top: 1rem; }
     .grid figure img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+    /* contain, not cover: phone videos are often portrait. */
+    .grid figure video { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: #111; }
     .ph-link { cursor: zoom-in; display: block; }
     .grid figcaption { padding: 0.6rem 0.75rem; color: var(--muted); font-size: 0.85rem; white-space: pre-line; }
     .closing { margin-top: 3rem; padding-top: 1.5rem; border-top: 1px solid var(--border); color: var(--muted); }

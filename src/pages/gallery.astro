@@ -1,7 +1,7 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
 import CldImage from '../components/CldImage.astro';
-import { albums, photoCount } from '../data/albums';
+import { albums, countLabel } from '../data/albums';
 ---
 
 <BaseLayout title="Gallery — Moratuwa 77'-82'" description="Batch photos through the years.">
@@ -15,7 +15,7 @@ import { albums, photoCount } from '../data/albums';
         <div class="album-meta">
           <span class="album-title">{album.title}</span>
           <span class="album-summary">{album.summary}</span>
-          <span class="album-count">{photoCount(album)} {photoCount(album) === 1 ? 'photo' : 'photos'}</span>
+          <span class="album-count">{countLabel(album)}</span>
         </div>
       </a>
     ))}

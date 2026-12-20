@@ -20,7 +20,7 @@ import reunion2026 from './reunion2026.ts';
 import vasanthaMaryland from './vasantha-maryland.ts';
 import ourTeachers from './our-teachers.ts';
 
-export type { Album, AlbumPhoto, AlbumSection } from './types.ts';
+export type { Album, AlbumPhoto, AlbumSection, AlbumVideo } from './types.ts';
 export { photosOf } from './types.ts';
 
 export const albums: Album[] = [
@@ -41,3 +41,12 @@ export const albumBySlug = (slug: string): Album | undefined =>
   albums.find((a) => a.slug === slug);
 
 export const photoCount = (album: Album): number => photosOf(album).length;
+
+const plural = (n: number, noun: string) => `${n} ${noun}${n === 1 ? '' : 's'}`;
+
+/** "40 photos", or "40 photos, 10 videos" for albums that have any. */
+export const countLabel = (album: Album): string => {
+  const videos = album.videos?.length ?? 0;
+  const photos = plural(photoCount(album), 'photo');
+  return videos ? `${photos}, ${plural(videos, 'video')}` : photos;
+};
