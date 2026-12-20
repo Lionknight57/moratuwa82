@@ -43,7 +43,17 @@ const album: Album = {
         {
           publicId: 'reunion2026/group-full',
           sourceFile: 'WhatsApp Image 2026-12-19 at 7.26.44 AM.jpeg',
-          caption: 'Batchmates and Spouses',
+          // Men placed by matching clothes to the named Batchmates photo. The other
+          // 11 ladies in the front row still need names from the batch.
+          caption:
+            'Batchmates and Spouses\n' +
+            'Front row: Deepa Liyanagama (5th from left)\n' +
+            'Middle rows L-R: Nihal Hettiarachchi, Pani Patrick Piyasena, Ariyadasa Abeywickrama, ' +
+            'Jayalath Warnakulasuriya, Denzil Lokuliyana, Rohitha Swarna, Priyantha Mendis, ' +
+            'Jayantha Gunathilake, Ranjith Wijegunasekera, Gamini Ranaweera, Senaka Wijesinghe, ' +
+            'Ranjith Salgado, Rohitha Fernando, Kolita Weerasekera, Nimal Gunarathne\n' +
+            'Back row L-R: Mohan Silva, Ruwan Weerasekera, Ananda Rajakaruna, Lakshman Joseph, ' +
+            'Saman Gamage, Jinasiri Samarakoon, Harischandra Liyanagamage',
         },
         {
           publicId: 'reunion2026/ladies-poolside',
