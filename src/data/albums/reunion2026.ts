@@ -63,7 +63,7 @@ const album: Album = {
         {
           publicId: 'reunion2026/three-on-wall',
           sourceFile: 'WhatsApp Image 2026-12-19 at 6.38.20 AM.jpeg',
-          caption: 'Civil Engineering Professors',
+          caption: 'Civil Engineering Professors\nRuwan, Priyantha M and Kolita',
         },
       ],
     },
